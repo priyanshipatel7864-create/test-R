@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#652e3b">
+<meta name="description" content="Join Drashti and Avadh for their wedding celebrations, 9–11 February 2027.">
+<title>Drashti &amp; Avadh • Wedding Invitation</title>
+<style>
+:root{--wine:#652e3b;--wine2:#391924;--gold:#ae8244;--cream:#fff9ed;--paper:#f6ebdc;--ink:#40282a;--muted:#785f5b;--line:#ddc8a5;--sage:#556553;--serif:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#f6ebdc;color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}
+body.locked{overflow:hidden}
+button,a{font:inherit;-webkit-tap-highlight-color:transparent}
+button{cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid #aa7529;outline-offset:4px}
+button[hidden],[hidden]{display:none!important}
+a{color:inherit}
+.top{position:sticky;top:0;z-index:5;background:#fff9edf5;border-bottom:1px solid var(--line);padding:10px max(14px,env(safe-area-inset-left));display:flex;justify-content:space-between;gap:10px;align-items:center}
+.brand{font-family:var(--serif);font-size:24px;color:var(--wine);font-style:italic;white-space:nowrap;line-height:1}
+.lang{display:flex;border:1px solid var(--line);border-radius:50px;padding:3px;gap:2px}
+.lang button{border:0;background:transparent;border-radius:50px;padding:5px 10px;font-size:12px;color:var(--muted)}
+.lang button[aria-pressed=true]{background:var(--wine);color:#fff7e7}
+.wrap{max-width:950px;margin:auto;padding:20px 16px 44px}
+.cover{min-height:620px;min-height:min(720px,calc(100svh - 88px));position:relative;overflow:hidden;background:radial-gradient(ellipse at center,#fff9ed 5%,#f4e4c9 80%);border:1px solid #c9a66c;border-radius:180px 180px 10px 10px;display:flex;align-items:center;justify-content:center;text-align:center;padding:56px 22px 42px}
+.cover:before{content:"";position:absolute;inset:10px;border:1px solid #b78e53;border-radius:inherit;pointer-events:none}
+.cover:after{content:"";position:absolute;width:75%;height:26%;bottom:-19%;left:12.5%;background:repeating-radial-gradient(ellipse at 50% 75%,transparent 0 13px,#b98c4870 14px 15px,transparent 16px 23px);pointer-events:none}
+.corner{position:absolute;font-size:44px;color:var(--gold);line-height:1;opacity:.65;pointer-events:none}.tl{left:25px;top:26%}.tr{right:25px;top:26%}.bl{left:25px;bottom:30px}.br{right:25px;bottom:30px}
+.cover-inner{position:relative;z-index:1;width:100%}
+.blessing{font-size:13px;letter-spacing:1.4px;color:var(--gold);font-weight:600}
+.mono{position:relative;width:89px;height:89px;border-radius:50%;margin:18px auto 22px;display:grid;place-items:center;border:1px solid var(--gold);outline:1px solid #c9a66c;outline-offset:5px;color:var(--wine);font-family:var(--serif);font-size:36px;font-style:italic}
+.mono span{letter-spacing:-8px;padding-right:7px}
+.kicker{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:700;margin:18px 0 10px}
+h1,h2,h3,p{margin:0}
+h1{font:italic clamp(52px,10vw,105px)/.96 var(--serif);letter-spacing:-3px;color:var(--wine);margin:12px 0 24px}
+h1 small{display:block;font-size:.42em;line-height:1.2;font-weight:normal;letter-spacing:0;color:var(--gold);margin:8px}
+.guest{font:italic 23px/1.3 var(--serif);color:var(--wine);overflow-wrap:anywhere}
+.welcome-copy{font-size:14px;max-width:390px;margin:10px auto 20px;color:var(--muted)}
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:11px 22px;min-height:44px;border-radius:40px;background:var(--wine);color:#fff7e7;text-decoration:none;border:1px solid var(--wine);font-weight:600;font-size:14px}
+.pill.alt{background:transparent;color:var(--wine)}
+.section{margin:54px auto 0;text-align:center;scroll-margin-top:85px}
+.section h2{font:normal clamp(36px,6vw,51px)/1.15 var(--serif);color:var(--wine);letter-spacing:-1px}
+.rule{color:var(--gold);font-size:15px;margin:5px auto 24px;display:flex;align-items:center;justify-content:center;gap:10px}.rule:before,.rule:after{content:"";width:42px;height:1px;background:var(--gold)}
+.sub{font-size:14px;color:var(--muted);margin:6px auto 20px}
+.scratch{position:relative;max-width:420px;height:202px;margin:22px auto 12px;background:var(--wine);color:#fff7e7;border:1px solid var(--gold);border-radius:18px;overflow:hidden}
+.secret{position:absolute;inset:10px;border:1px solid #c8a06c;border-radius:10px;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:15px}
+.secret strong{font:normal 44px/1 var(--serif);letter-spacing:-1px;margin:7px;color:#f7deb0}
+.secret span{font-size:13px;letter-spacing:1px}
+#scratchCanvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair;transition:opacity .5s;display:block}
+.scratch.revealed #scratchCanvas{opacity:0;pointer-events:none}
+.reveal{border:0;border-bottom:1px solid currentColor;background:transparent;color:var(--wine);padding:7px 3px;font-size:13px;min-height:38px}
+.countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:420px;margin:20px auto 0}
+.countdown>div{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:12px 2px}
+.countdown strong{display:block;font:normal 32px/1.2 var(--serif);font-variant-numeric:tabular-nums;color:var(--wine)}
+.countdown small{font-size:10px;letter-spacing:1.3px;color:var(--muted)}
+.events{display:grid;gap:13px;text-align:left;max-width:680px;margin:auto}
+.event{display:grid;grid-template-columns:83px minmax(0,1fr) 21px;align-items:center;gap:14px;border:1px solid var(--line);border-radius:14px;background:#fff9ee;color:var(--ink);padding:16px 14px;width:100%;text-align:left;min-height:108px;box-shadow:0 5px 16px #42251a08}
+.event:hover{border-color:var(--gold);background:#fff5e5}
+.datechip{display:flex;flex-direction:column;align-items:center;justify-content:center;border-right:1px solid var(--line);padding-right:13px;line-height:1.1;color:var(--wine)}
+.datechip b{font:normal 46px/1 var(--serif)}
+.datechip small{font-size:11px;letter-spacing:2px;margin-top:5px}
+.event strong{display:block;font:normal 25px/1.15 var(--serif);color:var(--wine);margin-bottom:5px}
+.event .gu{font-size:13px;color:var(--gold);font-weight:600;margin-bottom:3px}
+.venue{display:block;font-size:12px;color:var(--muted)}
+.arrow{font-size:25px;color:var(--gold)}
+.ending{background:#e9e6d7;border:1px solid #bfc1a2;border-radius:100px 100px 12px 12px;padding:40px 19px 38px}
+.ending h2{font-size:35px;color:var(--sage)}
+.hosts{font:normal 19px/1.65 var(--serif);margin:13px auto;max-width:430px}
+.footer{font-size:12px;color:var(--muted);text-align:center;margin:30px auto 0}
+.intro{position:fixed;inset:0;z-index:50;overflow-y:auto;display:grid;place-items:center;background:radial-gradient(circle at 50% 35%,#864d57,#3b1b26 90%);padding:22px;color:var(--cream);text-align:center}
+.envelope{position:relative;width:min(430px,100%);padding:38px 20px 36px;border:1px solid #bd965e;border-radius:155px 155px 18px 18px;background:linear-gradient(148deg,#f5e5c9,#fff8e9 48%,#e8cda5);color:var(--wine);box-shadow:0 25px 85px #160913a0}
+.envelope:before{content:"";inset:9px;position:absolute;border:1px solid #bb965e;border-radius:inherit;pointer-events:none}
+.envelope h2{font:italic clamp(35px,8vw,56px)/1.04 var(--serif);margin:17px auto 12px}
+.envelope h2 small{display:block;font-size:24px;color:var(--gold);margin:4px}
+.envelope .guest{font-size:21px;margin-top:15px}
+.seal{display:grid;place-items:center;margin:22px auto 13px;width:89px;height:89px;border-radius:50%;border:2px solid #d5b276;background:radial-gradient(circle at 30% 30%,#a75c69,#682f3d 65%,#3b1a29);color:#fce1ab;box-shadow:0 4px 14px #59333a80,inset 0 0 0 5px #f0bd6650;font:italic 35px/1 var(--serif);animation:pulse 2.8s infinite}
+@keyframes pulse{50%{transform:scale(1.07)}}
+.intro.closing{opacity:0;transition:opacity .45s;pointer-events:none}
+.intro .hint{font-size:12px;color:var(--muted)}
+dialog{width:min(480px,calc(100% - 28px));max-height:calc(100% - 32px);border:1px solid var(--gold);border-radius:20px;padding:0;background:#fff9ed;color:var(--ink);box-shadow:0 20px 90px #27141b80;overflow:auto}
+dialog::backdrop{background:#2e1722b5;backdrop-filter:blur(5px)}
+.modal-head{position:relative;background:var(--wine);padding:34px 22px 23px;text-align:center;color:#fff5dc;border-bottom:3px double #d8b77f}
+.modal-head h2{font:normal 37px/1.1 var(--serif);margin:8px 0;color:#ffebc8}
+.x{position:absolute;top:8px;right:10px;width:40px;height:40px;border:0;border-radius:50%;color:#fff5dc;background:#ffffff15;font-size:26px;line-height:1}
+.modal-content{padding:20px 18px 24px;text-align:center}
+.modal-content .place{color:var(--muted);font-size:14px;margin:3px 0 18px}
+.schedule{display:grid;gap:0;text-align:left;margin:12px 0 18px;border-top:1px solid var(--line)}
+.schedule div{display:flex;justify-content:space-between;gap:12px;padding:11px 2px;border-bottom:1px solid var(--line)}
+.schedule strong{font-size:13px;color:var(--wine);white-space:nowrap}
+.actions{display:flex;flex-wrap:wrap;justify-content:center;gap:9px}
+.modal-nav{display:flex;justify-content:space-between;margin-top:20px;gap:10px}
+.modal-nav button{border:0;background:none;color:var(--wine);font-size:12px;padding:8px}
+#next{position:fixed;z-index:4;bottom:calc(14px + env(safe-area-inset-bottom));right:14px;width:46px;height:46px;border-radius:50%;border:1px solid #d3b580;background:var(--wine);color:white;font-size:23px;box-shadow:0 4px 15px #40282a33}
+@media(max-width:480px){.wrap{padding:12px 12px 48px}.cover{min-height:570px;border-radius:110px 110px 9px 9px;padding:45px 15px 35px}.corner{font-size:30px}.tl,.tr{top:23%}.tl,.bl{left:16px}.tr,.br{right:16px}.lang button{padding:5px 8px}.section{margin-top:42px}.event{grid-template-columns:62px minmax(0,1fr) 16px;gap:11px;padding:14px 11px}.datechip{padding-right:9px}.datechip b{font-size:39px}.event strong{font-size:23px}.scratch{height:190px}.secret strong{font-size:39px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+</style>
+</head>
+<body class="locked">
+<!-- Customize wedding data and translations in the script below. -->
+<div class="intro" id="intro" role="dialog" aria-modal="true" aria-label="Wedding invitation">
+  <div class="envelope">
+    <div class="blessing" data-t="blessing">॥ Jai Swaminarayan ॥</div>
+    <h2>Drashti<small>&amp;</small>Avadh</h2>
+    <p class="guest" id="introGuest">Dear Guest,</p>
+    <p class="welcome-copy" data-t="invited">You are warmly invited to our wedding.</p>
+    <button class="seal" id="open" aria-label="Open invitation">D&amp;A</button>
+    <p class="hint" data-t="tapSeal">Tap the seal to open</p>
+  </div>
+</div>
+<div id="app" inert>
+<header class="top">
+  <span class="brand">D &amp; A</span>
+  <nav class="lang" aria-label="Language">
+    <button data-lang="en" aria-pressed="true">English</button>
+    <button data-lang="gu" aria-pressed="false">ગુજરાતી</button>
+    <button data-lang="hi" aria-pressed="false">हिंदी</button>
+  </nav>
+</header>
+<main class="wrap">
+<section class="cover" id="welcome">
+  <span aria-hidden="true" class="corner tl">❧</span><span aria-hidden="true" class="corner tr">❧</span>
+  <span aria-hidden="true" class="corner bl">❦</span><span aria-hidden="true" class="corner br">❦</span>
+  <div class="cover-inner">
+    <div class="blessing" data-t="blessing">॥ Jai Swaminarayan ॥</div>
+    <div class="mono" aria-hidden="true"><span>DA</span></div>
+    <p class="kicker" data-t="weddingOf">The wedding of</p>
+    <h1>Drashti<small>&amp;</small>Avadh</h1>
+    <p class="guest" id="coverGuest">Dear Guest,</p>
+    <p class="welcome-copy" data-t="welcome">With love and blessings, we invite you to share the joy of our wedding celebrations.</p>
+    <a class="pill" href="#save" data-t="explore">Discover the invitation ↓</a>
+  </div>
+</section>
+<section class="section" id="save">
+  <p class="kicker" data-t="mark">Mark your calendar</p>
+  <h2 data-t="saveDate">Save the Date</h2>
+  <div class="rule">✦</div>
+  <p class="sub" data-t="scratchHint">Scratch the golden card with your finger to reveal the wedding date.</p>
+  <div class="scratch" id="scratch">
+    <div class="secret"><span data-t="weddingDay">THE WEDDING DAY</span><strong>11 FEB 2027</strong><span data-t="hast">Hast Melap · 7:00 PM</span></div>
+    <canvas id="scratchCanvas" aria-hidden="true"></canvas>
+  </div>
+  <button class="reveal" id="reveal" data-t="tapReveal">Or tap to reveal the date</button>
+  <div class="countdown" aria-label="Wedding countdown">
+    <div><strong id="days">00</strong><small data-t="days">DAYS</small></div>
+    <div><strong id="hours">00</strong><small data-t="hours">HOURS</small></div>
+    <div><strong id="mins">00</strong><small data-t="mins">MINS</small></div>
+    <div><strong id="secs">00</strong><small data-t="secs">SECS</small></div>
+  </div>
+</section>
+<section class="section" id="celebrations">
+  <p class="kicker">શુભ લગ્નોત્સવ</p>
+  <h2 data-t="celebrations">The Celebrations</h2>
+  <div class="rule">✦</div>
+  <p class="sub" data-t="tapEvent">Tap an event to view the ceremony details and location.</p>
+  <div class="events" id="eventList"></div>
+</section>
+<section class="section ending" id="ending">
+  <p class="kicker" data-t="withLove">With love and blessings</p>
+  <h2 data-t="welcomeFrom">A warm welcome from</h2>
+  <div class="rule">✦</div>
+  <div class="hosts">Shree Dharmeshkumar Kantilal Patel<br>Smt. Alpaben (Ishani) Dharmeshkumar Patel</div>
+  <p class="sub" data-t="compliments">Best compliments from Parajiya Pariwar (Manipura).</p>
+  <p class="guest">Drashti &amp; Avadh</p>
+  <button class="pill alt" id="share" style="margin-top:19px" data-t="share">Share invitation</button>
+  <p class="sub" id="status" aria-live="polite"></p>
+</section>
+<footer class="footer">Drashti &amp; Avadh · 11 February 2027</footer>
+</main>
+<button id="next" aria-label="Next section">↓</button>
+</div>
+<dialog id="eventDialog" aria-labelledby="eventTitle">
+  <div class="modal-head">
+    <button class="x" id="close" aria-label="Close event">×</button>
+    <p id="eventGujarati"></p><h2 id="eventTitle"></h2><p id="eventDate"></p>
+  </div>
+  <div class="modal-content">
+    <p id="eventPlace" class="place"></p>
+    <div class="schedule" id="schedule"></div>
+    <div class="actions">
+      <a class="pill" id="map" target="_blank" rel="noopener noreferrer" data-t="map">View location ↗</a>
+      <button class="pill alt" id="calendar" data-t="calendar">Add to calendar</button>
+    </div>
+    <div class="modal-nav"><button id="previousEvent" data-t="prev">← Previous event</button><button id="nextEvent" data-t="next">Next event →</button></div>
+  </div>
+</dialog>
+<noscript><p style="padding:20px">Please enable JavaScript to open the interactive invitation. Wedding: 11 February 2027 at 7:00 PM.</p></noscript>
+<script>
+"use strict";
+// WEDDING DETAILS — edit here. Dates/times use India Standard Time (+05:30).
+const wedding = { date: "2027-02-11T19:00:00+05:30" };
+const events = [
+  {id:2,key:"mangalik",day:"09",month:"FEB",date:"2027-02-09",dateLabel:{en:"Tuesday, 9 February 2027",gu:"મંગળવાર, 9 ફેબ્રુઆરી 2027",hi:"मंगलवार, 9 फ़रवरी 2027"},title:{en:"Mangalik Prasang",gu:"માંગલિક પ્રસંગ",hi:"मांगलिक प्रसंग"},place:"Shree Panchvilla Bungalows, Memnagar, Ahmedabad",map:"https://www.google.com/maps/search/?api=1&query=B%2F4%20Shree%20Panchvilla%20Bunglows%2C%20Nr.%20B.D.%20Rao%20Hall%2C%20Memnagar%2C%20Ahmedabad%20380052",start:"09:00",end:"13:00",items:[
+    ["9:00 AM",{en:"Ganesh Sthapan",gu:"ગણેશ સ્થાપન",hi:"गणेश स्थापना"}],
+    ["9:30 AM",{en:"Mandap Muhurat",gu:"મંડપ મુહૂર્ત",hi:"मंडप मुहूर्त"}],
+    ["10:30 AM",{en:"Mameru",gu:"મામેરું",hi:"मामेरू"}],
+    ["",{en:"Followed by lunch",gu:"ત્યારબાદ ભોજન",hi:"इसके बाद दोपहर का भोजन"}]]},
+  {id:3,key:"carnival",day:"09",month:"FEB",date:"2027-02-09",dateLabel:{en:"Tuesday, 9 February 2027",gu:"મંગળવાર, 9 ફેબ્રુઆરી 2027",hi:"मंगलवार, 9 फ़रवरी 2027"},title:{en:"Carnival Evening",gu:"કાર્નિવલ સંધ્યા",hi:"कार्निवल संध्या"},place:"Blossom, New Science City Road, Ognaj",map:"https://maps.app.goo.gl/1p6TnqXAKZiF2rej8",start:"17:00",end:"21:00",items:[
+    ["5:00 PM",{en:"Carnival begins",gu:"કાર્નિવલનો પ્રારંભ",hi:"कार्निवल का शुभारंभ"}],["",{en:"Followed by dinner",gu:"ત્યારબાદ રાત્રિભોજન",hi:"इसके बाद रात्रिभोज"}]]},
+  {id:4,key:"sangeet",day:"10",month:"FEB",date:"2027-02-10",dateLabel:{en:"Wednesday, 10 February 2027",gu:"બુધવાર, 10 ફેબ્રુઆરી 2027",hi:"बुधवार, 10 फ़रवरी 2027"},title:{en:"Sangeet Night",gu:"સંગીત સંધ્યા",hi:"संगीत संध्या"},place:"Kapidhwaj Party Lawn, Ognaj",map:"https://goo.gl/maps/VeJarFN9yrLDZiuu6",start:"18:00",end:"22:00",items:[
+    ["6:00 PM",{en:"Sangeet Night",gu:"સંગીત સંધ્યા",hi:"संगीत संध्या"}],["",{en:"Followed by dinner",gu:"ત્યારબાદ રાત્રિભોજન",hi:"इसके बाद रात्रिभोज"}]]},
+  {id:5,key:"wedding",day:"11",month:"FEB",date:"2027-02-11",dateLabel:{en:"Thursday, 11 February 2027",gu:"ગુરુવાર, 11 ફેબ્રુઆરી 2027",hi:"गुरुवार, 11 फ़रवरी 2027"},title:{en:"Wedding",gu:"લગ્ન",hi:"विवाह"},place:"RD’s Farm, Kathwada",map:"https://maps.app.goo.gl/7zxoy1yh4vxvrcMq9",start:"19:00",end:"22:00",items:[
+    ["1:30 PM",{en:"Jaan Prasthan (from home)",gu:"જાન પ્રસ્થાન (ઘરેથી)",hi:"बारात प्रस्थान (घर से)"}],["7:00 PM",{en:"Hast Melap",gu:"હસ્તમેળાપ",hi:"हस्त मेलाप"}]]}
+];
+// Calendar end times are estimated for saving to a calendar; replace if confirmed.
+const strings = {
+ en:{blessing:"॥ Jai Swaminarayan ॥",invited:"You are warmly invited to our wedding.",tapSeal:"Tap the seal to open",weddingOf:"The wedding of",welcome:"With love and blessings, we invite you to share the joy of our wedding celebrations.",explore:"Discover the invitation ↓",mark:"Mark your calendar",saveDate:"Save the Date",scratchHint:"Scratch the golden card with your finger to reveal the wedding date.",weddingDay:"THE WEDDING DAY",hast:"Hast Melap · 7:00 PM",tapReveal:"Or tap to reveal the date",days:"DAYS",hours:"HOURS",mins:"MINS",secs:"SECS",celebrations:"The Celebrations",tapEvent:"Tap an event to view the ceremony details and location.",withLove:"With love and blessings",welcomeFrom:"A warm welcome from",compliments:"Best compliments from Parajiya Pariwar (Manipura).",share:"Share invitation",map:"View location ↗",calendar:"Add to calendar",prev:"← Previous event",next:"Next event →",scr:"SCRATCH HERE",scr2:"A special date awaits",dear:"Dear",guest:"Guest",copied:"Invitation link copied.",noevents:"No celebrations selected for this invitation."},
+ gu:{blessing:"॥ જય સ્વામિનારાયણ ॥",invited:"અમારા લગ્નમાં આપને હાર્દિક આમંત્રણ છે.",tapSeal:"આમંત્રણ ખોલવા મહોર પર ટૅપ કરો",weddingOf:"શુભ લગ્ન",welcome:"સ્નેહ અને આશીર્વાદ સાથે અમારા લગ્નોત્સવમાં આપને આમંત્રિત કરીએ છીએ.",explore:"આમંત્રણ જુઓ ↓",mark:"તારીખ યાદ રાખો",saveDate:"શુભ લગ્ન તારીખ",scratchHint:"લગ્નની તારીખ જાણવા કાર્ડ પર આંગળીથી સ્ક્રેચ કરો.",weddingDay:"શુભ લગ્ન દિવસ",hast:"હસ્તમેળાપ · સાંજે 7:00",tapReveal:"અથવા તારીખ જોવા અહીં ટૅપ કરો",days:"દિવસ",hours:"કલાક",mins:"મિનિટ",secs:"સેકન્ડ",celebrations:"લગ્નોત્સવ",tapEvent:"પ્રસંગની વિગતો અને સ્થળ જોવા ટૅપ કરો.",withLove:"સ્નેહ અને આશીર્વાદ સાથે",welcomeFrom:"હાર્દિક સ્વાગત",compliments:"પરાજિયા પરિવાર (મણિપુરા) તરફથી શુભેચ્છાઓ.",share:"આમંત્રણ શેર કરો",map:"સ્થળ જુઓ ↗",calendar:"કૅલેન્ડરમાં ઉમેરો",prev:"← અગાઉનો પ્રસંગ",next:"આગળનો પ્રસંગ →",scr:"અહીં સ્ક્રેચ કરો",scr2:"ખાસ તારીખ તમારી રાહ જુએ છે",dear:"સ્નેહી શ્રી",guest:"મહેમાન",copied:"આમંત્રણની લિંક કૉપી થઈ.",noevents:"આ આમંત્રણ માટે કોઈ પ્રસંગ પસંદ નથી."},
+ hi:{blessing:"॥ जय स्वामिनारायण ॥",invited:"हमारे विवाह में आपका हार्दिक आमंत्रण है।",tapSeal:"निमंत्रण खोलने के लिए मुहर पर टैप करें",weddingOf:"शुभ विवाह",welcome:"स्नेह और आशीर्वाद के साथ हम आपको अपने विवाह उत्सव में आमंत्रित करते हैं।",explore:"निमंत्रण देखें ↓",mark:"तारीख याद रखें",saveDate:"शुभ विवाह की तारीख",scratchHint:"विवाह की तारीख देखने के लिए कार्ड को उंगली से स्क्रैच करें।",weddingDay:"शुभ विवाह दिवस",hast:"हस्त मेलाप · शाम 7:00",tapReveal:"या तारीख देखने के लिए टैप करें",days:"दिन",hours:"घंटे",mins:"मिनट",secs:"सेकंड",celebrations:"विवाह समारोह",tapEvent:"समारोह और स्थान की जानकारी देखने के लिए टैप करें।",withLove:"स्नेह और आशीर्वाद सहित",welcomeFrom:"हार्दिक स्वागत",compliments:"पराजिया परिवार (मणिपुरा) की ओर से शुभकामनाएँ।",share:"निमंत्रण साझा करें",map:"स्थान देखें ↗",calendar:"कैलेंडर में जोड़ें",prev:"← पिछला समारोह",next:"अगला समारोह →",scr:"यहाँ स्क्रैच करें",scr2:"एक खास तारीख आपका इंतज़ार कर रही है",dear:"प्रिय",guest:"अतिथि",copied:"निमंत्रण लिंक कॉपी हो गया।",noevents:"इस निमंत्रण में कोई समारोह चयनित नहीं है।"}
+};
+const qs=new URLSearchParams(location.search);
+let lang=Object.prototype.hasOwnProperty.call(strings,qs.get("lang"))?qs.get("lang"):"en";
+const guest=(qs.get("to")||"").trim().slice(0,100);
+const filter=qs.get("ev");
+// Custom filter IDs: 2=mangalik, 3=carnival, 4=sangeet, 5 or 6=wedding.
+// Named IDs are also accepted, e.g. ?ev=sangeet,wedding
+const selected=filter===null?events:events.filter(e=>filter.split(",").map(x=>x.trim().toLowerCase()).some(x=>x===String(e.id)||x===e.key||(e.key==="wedding"&&x==="6")));
+const el=id=>document.getElementById(id);
+let active=-1, revealed=false,lastCard=null;
+const dialog=el("eventDialog");
+const t=key=>strings[lang][key]||strings.en[key];
+function render(){
+ document.documentElement.lang=lang;
+ document.querySelectorAll("[data-t]").forEach(n=>n.textContent=t(n.dataset.t));
+ document.querySelectorAll("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.lang===lang)));
+ el("introGuest").textContent=el("coverGuest").textContent=t("dear")+" "+(guest||t("guest"))+",";
+ renderEvents();
+ if(dialog.open && active>=0)fillEvent(active);
+ if(!revealed)paintScratch();
+}
+document.querySelectorAll("[data-lang]").forEach(b=>b.addEventListener("click",()=>{
+ lang=b.dataset.lang;render();
+ const u=new URL(location.href);u.searchParams.set("lang",lang);
+ try{history.replaceState(null,"",u.href)}catch(e){}
+}));
+el("open").addEventListener("click",()=>{
+ const intro=el("intro");intro.classList.add("closing");
+ el("app").removeAttribute("inert");document.body.classList.remove("locked");
+ setTimeout(()=>{intro.hidden=true;el("welcome").scrollIntoView({behavior:"auto",block:"start"});},450);
+});
+function renderEvents(){
+ const list=el("eventList");list.replaceChildren();
+ if(!selected.length){const p=document.createElement("p");p.textContent=t("noevents");list.append(p);return;}
+ selected.forEach((event,i)=>{
+  const b=document.createElement("button");b.className="event";b.type="button";
+  const date=document.createElement("span");date.className="datechip";
+  const day=document.createElement("b");day.textContent=event.day;const month=document.createElement("small");month.textContent=event.month;date.append(day,month);
+  const content=document.createElement("span");
+  const gu=document.createElement("span");gu.className="gu";gu.textContent=lang==="gu"?event.title.en:event.title.gu;
+  const title=document.createElement("strong");title.textContent=event.title[lang];
+  const venue=document.createElement("span");venue.className="venue";venue.textContent=event.place;
+  content.append(gu,title,venue);
+  const arrow=document.createElement("span");arrow.className="arrow";arrow.setAttribute("aria-hidden","true");arrow.textContent="›";
+  b.append(date,content,arrow);b.addEventListener("click",()=>{lastCard=b;openEvent(i)});list.append(b);
+ });
+}
+function fillEvent(i){
+ active=i;const e=selected[i];
+ el("eventTitle").textContent=e.title[lang];el("eventDate").textContent=e.dateLabel[lang];
+ el("eventGujarati").textContent=lang==="gu"?e.title.en:e.title.gu;
+ el("eventPlace").textContent=e.place;
+ el("map").href=e.map;
+ const list=el("schedule");list.replaceChildren();
+ e.items.forEach(([time,name])=>{
+  const row=document.createElement("div");const label=document.createElement("span");label.textContent=name[lang];
+  const clock=document.createElement("strong");clock.textContent=time;row.append(label,clock);list.append(row);
+ });
+ el("previousEvent").hidden=i===0;el("nextEvent").hidden=i===selected.length-1;
+}
+function openEvent(i){
+ if(i<0||i>=selected.length)return;
+ fillEvent(i);
+ if(!dialog.open)dialog.showModal();
+ document.body.classList.add("locked");dialog.scrollTop=0;
+}
+el("close").addEventListener("click",()=>dialog.close());
+dialog.addEventListener("click",e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();}});
+dialog.addEventListener("close",()=>{document.body.classList.remove("locked");if(lastCard&&lastCard.isConnected)lastCard.focus({preventScroll:true});});
+el("previousEvent").addEventListener("click",()=>openEvent(active-1));el("nextEvent").addEventListener("click",()=>openEvent(active+1));
+el("calendar").addEventListener("click",()=>{
+ const e=selected[active];if(!e)return;
+ const toICS=s=>new Date(s).toISOString().replace(/[-:]/g,"").replace(/\.\d{3}Z$/,"Z");
+ const esc=s=>String(s).replace(/\\/g,"\\\\").replace(/\n/g,"\\n").replace(/,/g,"\\,").replace(/;/g,"\\;");
+ const start=toICS(e.date+"T"+e.start+":00+05:30"),end=toICS(e.date+"T"+e.end+":00+05:30");
+ const info=e.items.map(([time,name])=>(time?time+" — ":"")+name.en).join("\n")+"\n"+e.map+"\nEnd time is approximate.";
+ const content=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Drashti and Avadh//Wedding Invitation//EN","CALSCALE:GREGORIAN","BEGIN:VEVENT","UID:"+e.key+"-2027@drashti-avadh","DTSTAMP:"+toICS(Date.now()),"DTSTART:"+start,"DTEND:"+end,"SUMMARY:"+esc("Drashti & Avadh — "+e.title.en),"LOCATION:"+esc(e.place),"DESCRIPTION:"+esc(info),"END:VEVENT","END:VCALENDAR"].join("\r\n")+"\r\n";
+ const url=URL.createObjectURL(new Blob([content],{type:"text/calendar;charset=utf-8"}));const a=document.createElement("a");a.href=url;a.download=e.key+".ics";document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),2000);
+});
+// Scratch card: pointer input works with mouse, pen and modern iPhone Safari.
+// Explicit touch fallback and an accessible reveal button are included.
+const canvas=el("scratchCanvas"),ctx=canvas.getContext("2d",{willReadFrequently:true});
+let dragging=false,prev=null,lastCheck=0;
+function paintScratch(){
+ if(revealed||!ctx)return;
+ const w=canvas.clientWidth,h=canvas.clientHeight;if(!w||!h)return;
+ const d=Math.min(devicePixelRatio||1,2);canvas.width=Math.round(w*d);canvas.height=Math.round(h*d);
+ ctx.setTransform(d,0,0,d,0,0);ctx.globalCompositeOperation="source-over";
+ const g=ctx.createLinearGradient(0,0,w,h);g.addColorStop(0,"#916431");g.addColorStop(.26,"#e7c48b");g.addColorStop(.53,"#b5884b");g.addColorStop(.76,"#f5d7a1");g.addColorStop(1,"#946933");ctx.fillStyle=g;ctx.fillRect(0,0,w,h);
+ ctx.strokeStyle="#ffffff35";ctx.lineWidth=1;
+ for(let x=-h;x<w;x+=15){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x+h,h);ctx.stroke();}
+ ctx.fillStyle="#442c1d";ctx.textAlign="center";ctx.textBaseline="middle";ctx.font="600 21px Georgia, serif";ctx.fillText(t("scr"),w/2,h/2-9);
+ ctx.font="12px system-ui, sans-serif";ctx.fillText(t("scr2"),w/2,h/2+19);
+}
+function point(clientX,clientY){const r=canvas.getBoundingClientRect();return{x:clientX-r.left,y:clientY-r.top}}
+function scratchAt(p){
+ if(revealed||!ctx)return;
+ ctx.globalCompositeOperation="destination-out";ctx.lineCap="round";ctx.lineJoin="round";ctx.lineWidth=42;ctx.beginPath();ctx.moveTo(prev?prev.x:p.x,prev?prev.y:p.y);ctx.lineTo(p.x+.05,p.y+.05);ctx.stroke();prev=p;
+ if(performance.now()-lastCheck>130){lastCheck=performance.now();checkScratch();}
+}
+function checkScratch(){
+ if(revealed||!ctx)return;
+ const pixels=ctx.getImageData(0,0,canvas.width,canvas.height).data;
+ let clear=0,total=0;
+ for(let i=3;i<pixels.length;i+=4*17){total++;if(pixels[i]<30)clear++;}
+ if(clear/total>0.37)revealDate();
+}
+function revealDate(){revealed=true;el("scratch").classList.add("revealed");canvas.setAttribute("aria-hidden","true");el("reveal").hidden=true;}
+function down(x,y){dragging=true;prev=null;scratchAt(point(x,y))}
+function move(x,y){if(dragging)scratchAt(point(x,y))}
+function up(){if(dragging){dragging=false;prev=null;checkScratch();}}
+if("PointerEvent" in window){
+ canvas.addEventListener("pointerdown",e=>{e.preventDefault();try{canvas.setPointerCapture(e.pointerId)}catch{}down(e.clientX,e.clientY)});
+ canvas.addEventListener("pointermove",e=>{if(dragging){e.preventDefault();move(e.clientX,e.clientY)}});
+ canvas.addEventListener("pointerup",up);canvas.addEventListener("pointercancel",up);canvas.addEventListener("lostpointercapture",up);
+}else{
+ canvas.addEventListener("touchstart",e=>{e.preventDefault();down(e.touches[0].clientX,e.touches[0].clientY)},{passive:false});
+ canvas.addEventListener("touchmove",e=>{e.preventDefault();move(e.touches[0].clientX,e.touches[0].clientY)},{passive:false});
+ canvas.addEventListener("touchend",up);canvas.addEventListener("touchcancel",up);
+ canvas.addEventListener("mousedown",e=>down(e.clientX,e.clientY));window.addEventListener("mousemove",e=>move(e.clientX,e.clientY));window.addEventListener("mouseup",up);
+}
+el("reveal").addEventListener("click",revealDate);
+let prevWidth=canvas.clientWidth;window.addEventListener("resize",()=>{if(!revealed&&Math.abs(canvas.clientWidth-prevWidth)>2){prevWidth=canvas.clientWidth;paintScratch()}});
+function tick(){
+ let s=Math.max(0,Math.floor((Date.parse(wedding.date)-Date.now())/1000));
+ const units=[Math.floor(s/86400),Math.floor(s%86400/3600),Math.floor(s%3600/60),s%60];
+ ["days","hours","mins","secs"].forEach((id,i)=>el(id).textContent=String(units[i]).padStart(2,"0"));
+}
+const sections=["welcome","save","celebrations","ending"].map(el);
+el("next").addEventListener("click",()=>{
+ const next=sections.find(s=>s.getBoundingClientRect().top>110);
+ (next||sections[0]).scrollIntoView({behavior:"smooth",block:"start"});
+});
+el("share").addEventListener("click",async()=>{
+ const url=new URL(location.href);url.hash="";
+ try{
+  if(navigator.share){await navigator.share({title:"Drashti & Avadh — Wedding Invitation",url:url.href});return;}
+  if(navigator.clipboard){await navigator.clipboard.writeText(url.href);el("status").textContent=t("copied");return;}
+ }catch(e){if(e.name==="AbortError")return;}
+ window.prompt("Copy invitation link:",url.href);
+});
+render();tick();setInterval(tick,1000);
+</script>
+</body>
+</html>
